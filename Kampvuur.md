@@ -1,4 +1,4 @@
-Wij hebben als team besproken wat er goed ging wat niet en wat beter kan.
+Wij hebben als team besproken wat goed ging, wat niet goed ging en wat beter kan.
 
 # Slechte punten
 
